@@ -8,6 +8,7 @@ dependencies = [
     "ipympl>=0.10.0",
     "matplotlib>=3.11.0",
     "numpy>=2.4.6",
+    "trackio>=0.30.3",
 ]
 
 [dependency-groups]
